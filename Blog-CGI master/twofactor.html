@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<style>
+  body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;  
+    align-items: center;       
+    background: #f2f2f2;
+  }
+
+  .login-box {
+    padding: 20px;
+    background: white;
+    border-radius: 8px;
+    width: 300px;
+  }
+
+  .login-box input {
+    width: 100%;
+    padding: 8px;
+    margin-top: 10px;
+	box-sizing: border-box;
+  }
+
+  .login-box input[type=submit] {
+    margin-top: 15px;
+  }
+</style>
+
+
+ </head>
+
+<body>
+
+
+
+<div class="login-box">
+    <p style="text-align:center; margin-top: 10px;">
+	<label> Verify account with 2fa code </label>
+	<form action="/cgi-bin/twofactor.cgi" method="POST">
+        
+	    <label>Username:</label><input type="text" name="username"><br>
+		<label>2FA code:</label><input type="text" name="code"><br>
+		
+
+		<input type="submit" value="Submit">
+		
+	</form>
+	<p style="text-align:center; margin-top: 10px;">
+	<a href="login-page.html">Back to login</a>
+	</p>
+</div>
+
+</body>
+  
+</html>

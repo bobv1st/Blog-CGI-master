@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<style>
+  body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;  
+    align-items: center;       
+    background: #f2f2f2;
+  }
+
+  .login-box {
+    padding: 20px;
+    background: white;
+    border-radius: 8px;
+    width: 300px;
+  }
+
+  .login-box input {
+    width: 100%;
+    padding: 8px;
+    margin-top: 10px;
+	box-sizing: border-box;
+  }
+
+  .login-box input[type=submit] {
+    margin-top: 15px;
+  }
+</style>
+
+
+ </head>
+
+<body>
+
+
+
+<div class="login-box">
+
+	<form action="/cgi-bin/create_account.cgi" method="POST">
+		<label>Username:</label><input type="text" name="username"><br>
+		<label>Password:</label><input type="password" name="password"><br>
+		<label>Email:</label><input type="text" name="email"><br>
+		<input type="submit" value="Create account">
+		
+	</form>
+	<p style="text-align:center; margin-top: 10px;">
+	<a href="login.html">Already got an account? Login</a>
+	</p>
+</div>
+
+</body>
+
+</html>
